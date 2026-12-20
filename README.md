@@ -217,6 +217,7 @@ Video is the highest-converting content format. These tools let you produce prof
 - [ElevenLabs](https://elevenlabs.io) - Best AI voice synthesis available. Clone your voice, generate realistic narration, and produce audio content at scale. `Freemium`
 - [Riverside.fm](https://riverside.fm) - Remote podcast and video recording with local-quality audio, AI transcription, and clip extraction. `Freemium`
 - [Otter.ai](https://otter.ai) - Real-time meeting transcription with summaries and action items. Connects to Zoom, Google Meet, and Microsoft Teams. `Freemium`
+- [ReMynd](https://remyndai.com) - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support. `Freemium`
 - [Fathom](https://fathom.video) - Free AI meeting recorder and note-taker. Records, transcribes, and summarizes your calls. One of the best free tools on this list. `Freemium`
 - [Buzzsprout](https://buzzsprout.com) - Podcast hosting with AI tools for transcription and chapters. Clean interface, great analytics. `Freemium`
 - [Adobe Podcast](https://podcast.adobe.com) - AI audio enhancement that turns low-quality microphone recordings into studio-quality audio. Free and genuinely impressive. `Free`
