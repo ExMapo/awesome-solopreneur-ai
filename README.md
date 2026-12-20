@@ -171,6 +171,7 @@ For most solopreneurs, LinkedIn is where deals happen. These tools help you show
 
 You don't need a designer on retainer. These tools produce professional results — as long as you bring the taste.
 
+- [Ace Data Cloud Studio](https://studio.acedata.cloud/) - Draft a poster from a reference image and let a customer try the same task on a branded page. `Paid`
 - [Canva](https://canva.com) - The default. AI Magic Studio generates images, removes backgrounds, resizes for every platform, and writes copy suggestions. Free tier is genuinely excellent. `Freemium`
 - [Midjourney](https://midjourney.com) - Best image quality of any AI art generator. Produces editorial, marketing, and conceptual images that don't look AI-generated. `Paid`
 - [DALL-E 3](https://openai.com/dall-e-3) - OpenAI's image generator, built into ChatGPT Plus. Most accessible entry point for AI image generation. `Freemium`
