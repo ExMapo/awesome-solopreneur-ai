@@ -164,6 +164,7 @@ For most solopreneurs, LinkedIn is where deals happen. These tools help you show
 - [Later](https://later.com) - Visual social media planner with a link-in-bio tool and strong Instagram/TikTok features. `Freemium`
 - [Planable](https://planable.io) - Social media collaboration and approval tool. Best if you work with any clients or contractors on content. `Freemium`
 - [ManyChat](https://manychat.com) - AI-powered Instagram and Facebook DM automation. Turn comments into conversations and conversations into clients. `Freemium`
+- [Sofia](https://www.sofia-post.com/en) - Turns a local business owner’s own photos into AI-drafted posts they can review and schedule across multiple networks. `Freemium`
 
 ---
 
