@@ -128,6 +128,7 @@ The money is in the list. These tools help you build it, nurture it, and turn it
 - [Instantly](https://instantly.ai) - Cold email at scale with inbox warming, AI personalization, and deliverability tracking. The tool agencies use for high-volume outreach. `Freemium`
 - [Smartlead](https://smartlead.ai) - High-volume cold email infrastructure with unlimited email senders and AI optimization. For serious outreach. `Paid`
 - [Lemlist](https://lemlist.com) - Cold email + LinkedIn + calls in one sequence. Known for image and video personalization that actually stands out. `Paid`
+- [LinkedCamp](https://www.linkedcamp.com/mcp) - Runs LinkedIn and email outreach campaigns, leads and replies from an AI assistant over MCP. `Paid`
 - [Apollo.io](https://apollo.io) - 275M+ prospect database + outreach automation + CRM. One of the best value tools in sales for solopreneurs. `Freemium`
 - [Saleshandy](https://saleshandy.com) - Clean cold email platform with AI email variations, A/B testing, and a solid lead finder. `Freemium`
 - [GMass](https://gmass.co) - Cold email directly inside Gmail. The most frictionless way to start if you're already in Google. `Paid`
