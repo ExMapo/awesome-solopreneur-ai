@@ -386,6 +386,7 @@ Money is the point. These tools handle the financial administration so you can f
 
 Even as a solopreneur, clients expect fast responses. These tools handle routine inquiries and let you be responsive without being always-on.
 
+- [ChatPine](https://chatpine.com/) - Check answers to frequent client questions before putting a support widget on a solo business website. `Freemium`
 - [Intercom](https://intercom.com) - Customer messaging platform with Fin AI, which resolves 50%+ of common questions without human intervention. `Paid`
 - [Tidio](https://tidio.com) - Live chat + AI chatbot for small businesses. Free tier supports 50 AI conversations per month. Easy to set up. `Freemium`
 - [Crisp](https://crisp.chat) - Customer messaging with AI chatbot, shared inbox, and CRM. Generous free tier for solopreneurs. `Freemium`
