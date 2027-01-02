@@ -199,6 +199,7 @@ Video is the highest-converting content format. These tools let you produce prof
 
 - [Descript](https://descript.com) - Edit video by editing the transcript. Delete filler words in bulk, overdub your voice, add captions. The most revolutionary video editor for solopreneurs. `Freemium`
 - [CapCut](https://capcut.com) - Free video editor with AI auto-captions, background removal, noise reduction, and templates. Dominates short-form content. `Freemium`
+- [GenPlenty](https://genplenty.com/) - Turn a product photo into a short clip for your shop and check the estimated credit cost before rendering. `Paid`
 - [OpusClip](https://opus.pro) - Upload a long video and AI cuts it into viral short clips with captions and hook scoring. `Freemium`
 - [Submagic](https://submagic.co) - AI-powered captioning and short-form video editor. Produces B-roll, emojis, and captions automatically. `Freemium`
 - [RunwayML](https://runwayml.com) - Professional-grade AI video tools including text-to-video, video editing, and green screen removal. `Freemium`
